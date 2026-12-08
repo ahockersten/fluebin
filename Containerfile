@@ -4,7 +4,7 @@ COPY build_files /
 COPY system_files /system_files
 
 # Base Image
-FROM ghcr.io/ublue-os/bluefin-dx-nvidia-open:stable@sha256:8c1570fad7a2d5c9dfcac3810b78b704c41cb0491c7168667c491174470c2dea
+FROM ghcr.io/ublue-os/bluefin-dx-nvidia-open:stable@sha256:3836218d7dad2bdf53ec8dbd167cfdaded2a5a378f9a642e307923f39afc4204
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:testing
 # FROM ghcr.io/ublue-os/aurora:stable
